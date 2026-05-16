@@ -1,0 +1,31 @@
+{
+    "name": "a_test_plugin",
+    "version": "1.0.0",
+    "description": "a_test_plugin 插件",
+    "author": "micraft1024a",
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "config",
+            "component_name": "config",
+            "dependencies": []
+        },
+        {
+            "component_type": "plus_command",
+            "component_name": "example_command",
+            "dependencies": []
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "categories": [
+        "chat"
+    ],
+    "tags": [
+        "aa",
+        "ww"
+    ]
+}

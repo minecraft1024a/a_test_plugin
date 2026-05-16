@@ -1,0 +1,11 @@
+[project]
+name = "a_test_plugin"
+version = "1.0.0"
+description = "MoFox-Bot 插件"
+authors = [
+    {name = "micraft1024a", email = "wwwww95915@qq.com"}
+]
+license = {text = "GPL-v3.0"}
+requires-python = ">=3.11"
+
+dependencies = []
